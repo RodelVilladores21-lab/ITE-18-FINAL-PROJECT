@@ -12,6 +12,6 @@ defineProps({
       <h1>{{ title }}</h1>
     </div>
 
-    <span>Welcome, {{ user.name }}</span>
+    
   </header>
 </template>
