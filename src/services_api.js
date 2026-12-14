@@ -1,4 +1,4 @@
-const API_URL = import.meta.env.VITE_API_URL || 'http://localhost:3000/api'
+const API_URL = 'https://agritrack-final-project-2.onrender.com/api'
 
 export function getToken() { return localStorage.getItem('agri_token') }
 export function setSession(token, user) {
